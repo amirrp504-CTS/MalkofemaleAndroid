@@ -8,7 +8,7 @@
         <package android:name="com.zhiliaoapp.musically" />
         <package android:name="com.android.chrome" />
     </queries>
-    <application android:allowBackup="false" android:label="Malkofemale" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:supportsRtl="true">
+    <application android:icon="@drawable/malko_launcher" android:roundIcon="@drawable/malko_launcher" android:allowBackup="false" android:label="MALKO" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:supportsRtl="true">
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
         </activity>
